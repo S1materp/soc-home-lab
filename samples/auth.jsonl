@@ -1,0 +1,7 @@
+{"timestamp": "2026-01-01T10:00:00+00:00", "host": "ubuntu-lab", "source_ip": "192.0.2.10", "user": "demo", "action": "auth_failure", "lab_source": "soc_home_lab"}
+{"timestamp": "2026-01-01T10:01:00+00:00", "host": "ubuntu-lab", "source_ip": "192.0.2.10", "user": "demo", "action": "auth_failure", "lab_source": "soc_home_lab"}
+{"timestamp": "2026-01-01T10:02:00+00:00", "host": "ubuntu-lab", "source_ip": "192.0.2.10", "user": "demo", "action": "auth_failure", "lab_source": "soc_home_lab"}
+{"timestamp": "2026-01-01T10:03:00+00:00", "host": "ubuntu-lab", "source_ip": "192.0.2.10", "user": "demo", "action": "auth_failure", "lab_source": "soc_home_lab"}
+{"timestamp": "2026-01-01T10:04:00+00:00", "host": "ubuntu-lab", "source_ip": "192.0.2.10", "user": "demo", "action": "auth_failure", "lab_source": "soc_home_lab"}
+{"timestamp": "2026-01-01T10:04:30+00:00", "host": "ubuntu-lab", "source_ip": "192.0.2.10", "user": "demo", "action": "auth_success", "lab_source": "soc_home_lab"}
+{"timestamp": "2026-01-01T10:05:00+00:00", "host": "windows-lab", "source_ip": "198.51.100.20", "user": "student", "action": "auth_success", "lab_source": "soc_home_lab"}

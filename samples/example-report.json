@@ -1,0 +1,26 @@
+{
+  "events": 7,
+  "invalid_lines": [],
+  "alerts": [
+    {
+      "rule": "repeated_auth_failure",
+      "severity": "medium",
+      "timestamp": "2026-01-01T10:04:00+00:00",
+      "host": "ubuntu-lab",
+      "source_ip": "192.0.2.10",
+      "count": 5,
+      "users": [
+        "demo"
+      ]
+    },
+    {
+      "rule": "success_after_failures",
+      "severity": "high",
+      "timestamp": "2026-01-01T10:04:30+00:00",
+      "host": "ubuntu-lab",
+      "source_ip": "192.0.2.10",
+      "count": 5,
+      "user": "demo"
+    }
+  ]
+}

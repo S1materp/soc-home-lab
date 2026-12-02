@@ -1,0 +1,20 @@
+<group name="soc_home_lab,authentication,">
+  <rule id="110100" level="3">
+    <decoded_as>json</decoded_as>
+    <field name="lab_source">^soc_home_lab$</field>
+    <field name="action">^auth_failure$</field>
+    <description>Lab: authentication failure</description>
+  </rule>
+  <rule id="110101" level="8" frequency="5" timeframe="300">
+    <if_matched_sid>110100</if_matched_sid>
+    <same_field>source_ip</same_field>
+    <same_field>host</same_field>
+    <description>Lab: repeated authentication failures</description>
+  </rule>
+  <rule id="110102" level="3">
+    <decoded_as>json</decoded_as>
+    <field name="lab_source">^soc_home_lab$</field>
+    <field name="action">^auth_success$</field>
+    <description>Lab: authentication success</description>
+  </rule>
+</group>
